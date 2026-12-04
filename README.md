@@ -1,1 +1,0 @@
-# inii-adaa-pesann-darii-anakk-ayamm-buat-alya-
